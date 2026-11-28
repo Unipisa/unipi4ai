@@ -1,8 +1,8 @@
 # UniPi4AI
 
-Sorgente del plugin informativo dell'Università di Pisa per ChatGPT e Codex.
+Sorgente multi-AI del plugin informativo dell'Università di Pisa.
 
-Aiuta a orientarsi tra informazioni, procedure e servizi pubblici dell'Ateneo usando fonti istituzionali verificabili. Il plugin risponde nella lingua dell'utente, segnala i dati mancanti e rimanda all'ufficio competente quando una richiesta richiede una valutazione individuale.
+Aiuta a orientarsi tra informazioni, procedure e servizi pubblici dell'Ateneo usando fonti istituzionali verificabili. Può essere utilizzato da piattaforme che supportano plugin o pacchetti di skill e da agenti costruiti con modelli locali. Risponde nella lingua dell'utente, segnala i dati mancanti e rimanda all'ufficio competente quando una richiesta richiede una valutazione individuale.
 
 ## Ambiti coperti
 
@@ -32,6 +32,26 @@ unipi4ai/
 
 La cartella è autosufficiente: non dipende dai materiali di lavorazione, dagli archivi locali o dalla documentazione interna usata per mantenere il progetto.
 
+## Modalità di utilizzo
+
+### Plugin completo con routing
+
+Le piattaforme che supportano plugin o pacchetti di skill, come OpenAI e Anthropic, possono utilizzare il plugin completo. Il router `skills/unipi/SKILL.md` riconosce l'ambito della domanda e applica la skill specialistica pertinente.
+
+`plugin.json` contiene i metadati per OpenAI. Le altre piattaforme possono caricare l'albero `skills/unipi/` secondo il proprio meccanismo di installazione, mantenendo insieme router, skill specialistiche e riferimenti.
+
+### Skill specialistiche con modelli locali
+
+Negli agenti basati su modelli locali che non supportano il routing dinamico è possibile selezionare manualmente una singola skill specialistica:
+
+- `skills/unipi/skills/wis/`;
+- `skills/unipi/skills/semestre-aperto/`;
+- `skills/unipi/skills/master/`;
+- `skills/unipi/skills/erasmus/`;
+- `skills/unipi/skills/carriera-contribuzione/`.
+
+In questa modalità l'agente deve caricare la skill scelta, il relativo `references/facts.md` e le regole comuni contenute in `skills/unipi/SKILL.md`. La scelta del dominio viene quindi effettuata nella configurazione dell'agente anziché dal router durante la conversazione.
+
 ## Fonti e affidabilità
 
 Il plugin:
@@ -42,9 +62,9 @@ Il plugin:
 - non inventa requisiti, importi, contatti, eccezioni o collegamenti;
 - non sostituisce gli uffici competenti nelle decisioni su casi individuali.
 
-## Utilizzo come plugin
+## Distribuzione
 
-La radice del plugin è questa directory. Per creare un archivio da caricare su OpenAI, includere direttamente `plugin.json`, `README.md`, `assets/` e `skills/` nella radice dello ZIP.
+La radice del plugin è questa directory. Per creare un archivio destinato a una piattaforma che accetta questo formato, includere direttamente `plugin.json`, `README.md`, `assets/` e `skills/` nella radice dello ZIP.
 
 La versione dichiarata nel manifest è `1.0.0`. Il repository del progetto è [Unipisa/unipi4ai](https://github.com/Unipisa/unipi4ai); problemi e proposte possono essere segnalati tramite [GitHub Issues](https://github.com/Unipisa/unipi4ai/issues).
 
