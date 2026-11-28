@@ -1,5 +1,7 @@
 # UniPi4AI
 
+**Italiano** | [English](README.en.md)
+
 Skill e plugin multi-AI dell'Università di Pisa per orientarsi tra informazioni, procedure e servizi pubblici dell'Ateneo usando fonti istituzionali verificabili.
 
 ## Installazione
