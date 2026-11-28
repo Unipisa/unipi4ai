@@ -1,0 +1,11 @@
+{
+  "name": "unipi4ai",
+  "version": "1.0.0",
+  "description": "Informazioni, procedure e servizi pubblici dell'Università di Pisa basati su fonti istituzionali verificabili.",
+  "author": {
+    "name": "Università di Pisa"
+  },
+  "homepage": "https://github.com/Unipisa/unipi4ai",
+  "repository": "https://github.com/Unipisa/unipi4ai",
+  "license": "MIT"
+}

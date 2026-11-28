@@ -1,0 +1,15 @@
+{
+  "name": "unipi4ai",
+  "metadata": {
+    "description": "Skill e plugin multi-AI dell'Università di Pisa",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "unipi4ai",
+      "description": "Informazioni, procedure e servizi pubblici dell'Università di Pisa basati su fonti istituzionali verificabili.",
+      "source": "./",
+      "strict": true
+    }
+  ]
+}

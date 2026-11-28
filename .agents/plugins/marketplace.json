@@ -1,0 +1,21 @@
+{
+  "name": "unipi4ai",
+  "interface": {
+    "displayName": "UniPi4AI"
+  },
+  "plugins": [
+    {
+      "name": "unipi",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Unipisa/unipi4ai.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}
