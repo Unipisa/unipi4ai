@@ -1,95 +1,95 @@
 # UniPi4AI
 
-**Italiano** | [English](README.en.md)
+[Italiano](README.it.md) | **English**
 
-Skill e plugin multi-AI dell'Università di Pisa per orientarsi tra informazioni, procedure e servizi pubblici dell'Ateneo usando fonti istituzionali verificabili.
+A multi-AI skill and plugin from the University of Pisa that helps users navigate public university information, procedures, and services using verifiable institutional sources.
 
-## Installazione
+## Installation
 
-### OpenAI: ChatGPT e Codex
+### OpenAI: ChatGPT and Codex
 
-Per installare il plugin dal repository con Codex:
+To install the plugin from the repository with Codex:
 
 ```text
 codex plugin marketplace add Unipisa/unipi4ai
 ```
 
-Aprire quindi `/plugins`, scegliere il marketplace **UniPi4AI** e installare **Università di Pisa**. Riavviare il client se il plugin non compare subito.
+Then open `/plugins`, select the **UniPi4AI** marketplace, and install **Università di Pisa**. Restart the client if the plugin does not appear immediately.
 
-Chi gestisce un'organizzazione OpenAI può anche scaricare [il pacchetto completo](downloads/unipi4ai-openai-plugin-1.0.0.zip) e caricarlo dalla sezione **Plugins**. Il caricamento non equivale alla pubblicazione nella directory pubblica: sono comunque necessari verifica dell'editore e revisione OpenAI.
+OpenAI organization administrators can also download the [complete plugin package](downloads/unipi4ai-openai-plugin-1.0.0.zip) and upload it from the **Plugins** section. Uploading a package does not publish it in the public directory: publisher verification and OpenAI review are still required.
 
-[Documentazione ufficiale OpenAI sui plugin](https://developers.openai.com/plugins/build/plugins)
+[Official OpenAI plugin documentation](https://developers.openai.com/plugins/build/plugins)
 
 ### Claude
 
-In Claude Code aggiungere il repository come marketplace e installare il plugin:
+In Claude Code, add the repository as a marketplace and install the plugin:
 
 ```text
 /plugin marketplace add Unipisa/unipi4ai
 /plugin install unipi4ai@unipi4ai
 ```
 
-In Claude.ai scaricare [la skill completa UniPi](downloads/unipi-router-1.0.0.zip), aprire la gestione delle skill, scegliere **Add skill** e caricare lo ZIP. La disponibilità delle skill personalizzate dipende dal piano e dalle impostazioni dell'organizzazione.
+In Claude.ai, download the [complete UniPi skill](downloads/unipi-router-1.0.0.zip), open the skill manager, select **Add skill**, and upload the ZIP file. Custom skill availability depends on the subscription plan and organization settings.
 
-[Documentazione e raccolta ufficiale Anthropic Agent Skills](https://github.com/anthropics/skills)
+[Official Anthropic Agent Skills documentation and collection](https://github.com/anthropics/skills)
 
 ### Gemini
 
-Con Gemini CLI installare direttamente il repository come estensione:
+With Gemini CLI, install the repository directly as an extension:
 
 ```text
 gemini extensions install https://github.com/Unipisa/unipi4ai
 ```
 
-Riavviare le sessioni Gemini CLI già aperte. L'estensione carica le istruzioni UniPi e usa il router per scegliere l'ambito pertinente.
+Restart any Gemini CLI sessions that were already open. The extension loads the UniPi instructions and uses the router to select the relevant domain.
 
-[Documentazione ufficiale Gemini CLI Extensions](https://google-gemini.github.io/gemini-cli/docs/extensions/)
+[Official Gemini CLI Extensions documentation](https://google-gemini.github.io/gemini-cli/docs/extensions/)
 
-### Sistemi aperti e modelli locali
+### Open systems and local models
 
-Se l'agente supporta il formato Agent Skills, installare [la skill completa UniPi](downloads/unipi-router-1.0.0.zip) nella directory delle skill prevista dal sistema.
+If the agent supports the Agent Skills format, install the [complete UniPi skill](downloads/unipi-router-1.0.0.zip) in the skill directory used by that system.
 
-Se il modello o l'agente non supporta il routing dinamico:
+If the model or agent does not support dynamic routing:
 
-1. scaricare la skill specialistica dalla tabella seguente;
-2. estrarre lo ZIP nella directory delle skill dell'agente;
-3. caricare `SKILL.md` come istruzione della skill;
-4. rendere disponibile `references/facts.md` come contesto;
-5. applicare anche le regole comuni del router `unipi/SKILL.md` contenuto nel pacchetto completo.
+1. download the specialist skill from the table below;
+2. extract the ZIP file into the agent's skill directory;
+3. load `SKILL.md` as the skill instructions;
+4. make `references/facts.md` available as context;
+5. also apply the common rules from `unipi/SKILL.md`, included in the complete package.
 
-In questa modalità il dominio viene scelto nella configurazione dell'agente, non durante la conversazione.
+In this mode, the domain is selected in the agent configuration rather than during the conversation.
 
-## Download
+## Downloads
 
-| Pacchetto | Uso consigliato | Download |
+| Package | Recommended use | Download |
 |---|---|---|
-| Plugin completo OpenAI | ChatGPT, Codex e caricamento nel portale OpenAI | [ZIP](downloads/unipi4ai-openai-plugin-1.0.0.zip) |
-| Router UniPi completo | Claude, sistemi Agent Skills e routing multidominio | [ZIP](downloads/unipi-router-1.0.0.zip) |
-| WIS | Studenti internazionali, preiscrizione, visto e titoli esteri | [ZIP](downloads/unipi-wis-1.0.0.zip) |
-| Semestre aperto | Medicina, Odontoiatria, Veterinaria e corsi affini | [ZIP](downloads/unipi-semestre-aperto-1.0.0.zip) |
-| Master | Master universitari di I e II livello | [ZIP](downloads/unipi-master-1.0.0.zip) |
-| Erasmus+ | Mobilità Erasmus+ UE | [ZIP](downloads/unipi-erasmus-1.0.0.zip) |
-| Carriera e contribuzione | Carriera, laurea, trasferimenti, tasse e portale Alice | [ZIP](downloads/unipi-carriera-contribuzione-1.0.0.zip) |
+| Complete OpenAI plugin | ChatGPT, Codex, and OpenAI portal uploads | [ZIP](downloads/unipi4ai-openai-plugin-1.0.0.zip) |
+| Complete UniPi router | Claude, Agent Skills systems, and multi-domain routing | [ZIP](downloads/unipi-router-1.0.0.zip) |
+| WIS | International students, pre-enrolment, visas, and foreign qualifications | [ZIP](downloads/unipi-wis-1.0.0.zip) |
+| Open semester | Medicine, Dentistry, Veterinary Medicine, and related degree programmes | [ZIP](downloads/unipi-semestre-aperto-1.0.0.zip) |
+| Postgraduate master's programmes | First- and second-level University Master's programmes | [ZIP](downloads/unipi-master-1.0.0.zip) |
+| Erasmus+ | EU Erasmus+ mobility | [ZIP](downloads/unipi-erasmus-1.0.0.zip) |
+| Student careers and tuition | Careers, graduation, transfers, tuition fees, and the Alice portal | [ZIP](downloads/unipi-carriera-contribuzione-1.0.0.zip) |
 
-Le impronte SHA-256 degli archivi sono disponibili in [downloads/SHA256SUMS.txt](downloads/SHA256SUMS.txt).
+SHA-256 checksums for all archives are available in [downloads/SHA256SUMS.txt](downloads/SHA256SUMS.txt).
 
-## Cosa copre
+## Coverage
 
-- studenti internazionali e procedure WIS;
-- semestre aperto;
-- Master universitari;
-- mobilità Erasmus+;
-- carriera studentesca e contribuzione;
-- altri servizi UniPi, tramite il router generale e fonti pubbliche ufficiali.
+- international students and WIS procedures;
+- the open semester;
+- University Master's programmes;
+- Erasmus+ mobility;
+- student careers and tuition;
+- other UniPi services through the general router and official public sources.
 
-Il plugin non sostituisce gli uffici dell'Ateneo nelle valutazioni individuali e non deve inventare procedure, scadenze, importi, requisiti o contatti.
+The plugin does not replace University offices in individual decisions and must not invent procedures, deadlines, fees, requirements, or contact details.
 
-## Approfondimento tecnico
+## Technical details
 
-Architettura, struttura dei pacchetti, routing, fonti e modalità di manutenzione sono descritti in [docs/approfondimento-tecnico.md](docs/approfondimento-tecnico.md).
+Architecture, package structure, routing, sources, and maintenance are described in [docs/approfondimento-tecnico.md](docs/approfondimento-tecnico.md) (Italian).
 
-## Supporto e licenza
+## Support and licence
 
-Problemi e proposte possono essere segnalati tramite [GitHub Issues](https://github.com/Unipisa/unipi4ai/issues).
+Report problems and proposals through [GitHub Issues](https://github.com/Unipisa/unipi4ai/issues).
 
-Il codice e le skill sono distribuiti secondo la [licenza MIT](LICENSE). Il marchio dell'Università di Pisa incluso nel repository deve essere usato senza alterarne disegno, proporzioni o colori e nel rispetto delle linee guida di identità visiva dell'Ateneo.
+The code and skills are distributed under the [MIT licence](LICENSE). The University of Pisa mark included in this repository must be used without changing its design, proportions, or colours and in accordance with the University's visual identity guidelines.
