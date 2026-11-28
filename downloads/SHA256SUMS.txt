@@ -4,4 +4,4 @@ a85bd821e5d3dc385b9841fe227f8bb2ca979d1b69f5a3b1e24db9efdd82e56e  unipi-erasmus-
 8bfd8fca0e11af56babae5bcdc3b37568080ace75be6ca6e945833d7c4e15217  unipi-router-1.0.0.zip
 afce94cc8c472c7205ae9dc40ef79826fe414e76ebfea4c13ca0c2294fce9bec  unipi-semestre-aperto-1.0.0.zip
 8c9e389072da70b708e7a7692adf12c6862a588b56f85fcb46d3887a97fae99a  unipi-wis-1.0.0.zip
-2a5f0dd5d7cdbc8fc9d9ae06da7d53c070ab929ecbed08f460570f4cb77f9a91  unipi4ai-openai-plugin-1.0.0.zip
+b6d02c355d576ecc909390f8ecc66a57ba6b00659e76dfd0514593ff442a9f3f  unipi4ai-openai-plugin-1.0.0.zip

@@ -18,6 +18,8 @@
         "category": "Education & Research",
         "websiteURL": "https://github.com/Unipisa/unipi4ai",
         "supportURL": "https://github.com/Unipisa/unipi4ai/issues",
+        "privacyPolicyURL": "https://github.com/Unipisa/unipi4ai/blob/main/docs/privacy-policy.md",
+        "termsOfServiceURL": "https://github.com/Unipisa/unipi4ai/blob/main/docs/terms-of-use.md",
         "logo": "assets/cherubino.png",
         "composerIcon": "assets/cherubino.png",
         "capabilities": [

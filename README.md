@@ -92,4 +92,6 @@ Architecture, package structure, routing, sources, and maintenance are described
 
 Report problems and proposals through [GitHub Issues](https://github.com/Unipisa/unipi4ai/issues).
 
+Use of the skill is governed by the [UniPi4AI Terms of Use](docs/terms-of-use.md). The [UniPi4AI Privacy Notice](docs/privacy-policy.md) explains that the skill does not collect personal data or send conversations to the University of Pisa; data entered into an AI platform is handled under that provider's own terms and privacy notice.
+
 The code and skills are distributed under the [MIT licence](LICENSE). The University of Pisa mark included in this repository must be used without changing its design, proportions, or colours and in accordance with the University's visual identity guidelines.
