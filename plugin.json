@@ -1,0 +1,58 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "unipi",
+  "version": "1.0.0",
+  "description": "Public information assistant for University of Pisa services and procedures, grounded in verifiable institutional sources.",
+  "homepage": "https://github.com/Unipisa/unipi4ai",
+  "repository": "https://github.com/Unipisa/unipi4ai",
+  "author": {
+    "name": "Università di Pisa"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Università di Pisa",
+        "shortDescription": "Official UniPi information",
+        "longDescription": "Find public information about University of Pisa services and procedures. The plugin routes questions across international admissions, the open semester, postgraduate master's programmes, Erasmus+ mobility, student careers and tuition matters. It prioritizes official public sources, distinguishes verified information from details that still need confirmation, and directs users to the responsible office when a case requires an individual decision.",
+        "developerName": "Università di Pisa",
+        "category": "Education & Research",
+        "websiteURL": "https://github.com/Unipisa/unipi4ai",
+        "supportURL": "https://github.com/Unipisa/unipi4ai/issues",
+        "logo": "assets/cherubino.png",
+        "composerIcon": "assets/cherubino.png",
+        "capabilities": [
+          "University of Pisa public information",
+          "Official institutional sources",
+          "Multi-domain guidance"
+        ],
+        "defaultPrompt": [
+          "What is the official University of Pisa procedure for my case?",
+          "Help me find the most relevant official UniPi source.",
+          "Explain the steps and tell me what information is still needed."
+        ]
+      },
+      "review": {
+        "commerce": false,
+        "commerce_description": "This plugin provides public information and does not sell products, process purchases, or handle payments.",
+        "prompts": [
+          "I am an international non-EU student. How can I verify the pre-enrolment and visa procedure for a master's degree at the University of Pisa?",
+          "How does the 2026/2027 open semester work in Pisa, and which steps take place on Universitaly and which on Alice?",
+          "How do I apply for admission and then enrol in a postgraduate master's programme at the University of Pisa?",
+          "Who should I contact to change my Learning Agreement during an Erasmus+ mobility at the University of Pisa?",
+          "What are the official steps to submit a graduation application at the University of Pisa?",
+          "I need information about a UniPi service that does not yet have a specialist skill. Find the most specific official source without treating it as out of scope."
+        ]
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Initial public release with guidance for international admissions, the open semester, postgraduate master's programmes, Erasmus+ mobility, student careers and tuition matters, based on official public sources.",
+        "translations": {
+          "it-IT": {
+            "subtitle": "Informazioni e servizi UniPi",
+            "description": "Trova informazioni pubbliche su servizi e procedure dell'Università di Pisa. Il plugin instrada le domande tra ammissioni internazionali, semestre aperto, Master, mobilità Erasmus+, carriera studentesca e contribuzione. Privilegia fonti pubbliche ufficiali, distingue le informazioni verificate dai dettagli ancora da confermare e indirizza all'ufficio competente quando il caso richiede una decisione individuale."
+          }
+        }
+      }
+    }
+  }
+}
