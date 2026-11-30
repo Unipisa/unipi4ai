@@ -1,0 +1,14 @@
+{
+  "skillVersion": "1.1.0",
+  "released": "2026-11-30",
+  "updatePage": "https://github.com/Unipisa/unipi4ai",
+  "packages": {
+    "openai": "https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi4ai-openai-plugin-1.1.0.zip",
+    "router": "https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.1.0.zip",
+    "wis": "https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-wis-1.1.0.zip",
+    "semestre-aperto": "https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-semestre-aperto-1.1.0.zip",
+    "master": "https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-master-1.1.0.zip",
+    "erasmus": "https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-erasmus-1.1.0.zip",
+    "carriera-contribuzione": "https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-carriera-contribuzione-1.1.0.zip"
+  }
+}

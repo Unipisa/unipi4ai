@@ -64,4 +64,6 @@ I file `references/facts.md` sono proiezioni runtime: contengono soltanto i fatt
 
 ## Versione
 
-La versione corrente del plugin e dei pacchetti è `1.0.0`. Quando cambiano manifest, skill o fatti distribuiti, occorre incrementare la versione e rigenerare gli archivi e `SHA256SUMS.txt`.
+La versione corrente del plugin e dei pacchetti è `1.1.0`. Il file pubblico [`version.json`](../version.json) è il descrittore canonico usato dal router e dalle skill installate per rilevare una versione SemVer più recente. Il controllo avviene al massimo una volta per conversazione, non interrompe la risposta e resta silenzioso se l'accesso web o il descrittore non sono disponibili.
+
+Quando cambiano manifest, skill o fatti distribuiti, occorre incrementare la versione, aggiornare `version.json` e rigenerare gli archivi e `SHA256SUMS.txt`.

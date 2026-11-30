@@ -27,7 +27,7 @@ Non formulare una risposta completa dalla sola sintesi se la domanda riguarda gr
 
 In questi casi proporre:
 
-- [skill Semestre aperto UniPi](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-semestre-aperto-1.0.0.zip), per una richiesta interamente relativa al semestre aperto;
-- [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.0.0.zip), se la domanda coinvolge anche carriera, contribuzione, studenti internazionali o altri servizi.
+- [skill Semestre aperto UniPi](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-semestre-aperto-1.1.0.zip), per una richiesta interamente relativa al semestre aperto;
+- [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.1.0.zip), se la domanda coinvolge anche carriera, contribuzione, studenti internazionali o altri servizi.
 
 Istruzioni di installazione: [progetto UniPi4AI](https://github.com/Unipisa/unipi4ai).

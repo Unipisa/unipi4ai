@@ -7,6 +7,10 @@ description: Supporta domande sui Master universitari UniPi di I e II livello, d
 
 Applica anche le regole comuni del router `unipi`.
 
+## Controllo della versione
+
+Versione locale: `1.1.0`. Se il router non ha già eseguito il controllo in questa conversazione e puoi accedere al web, applica una sola volta la procedura **Controllo della versione** del router usando <https://raw.githubusercontent.com/Unipisa/unipi4ai/main/version.json>. Un controllo non riuscito non implica che la skill sia obsoleta e non deve interrompere la risposta.
+
 ## Routing interno
 
 Separa sempre:

@@ -7,6 +7,10 @@ description: Supporta studenti internazionali UniPi su preiscrizione, visto, tit
 
 Applica anche le regole comuni del router `unipi`.
 
+## Controllo della versione
+
+Versione locale: `1.1.0`. Se il router non ha già eseguito il controllo in questa conversazione e puoi accedere al web, applica una sola volta la procedura **Controllo della versione** del router usando <https://raw.githubusercontent.com/Unipisa/unipi4ai/main/version.json>. Un controllo non riuscito non implica che la skill sia obsoleta e non deve interrompere la risposta.
+
 ## Ambito
 
 Gestisci preiscrizione su Universitaly, studenti con titolo estero, visto per studio, Dichiarazione di Valore, CIMEA, codice fiscale, permesso di soggiorno, DSU, arrivo a Pisa e immatricolazione UniPi.

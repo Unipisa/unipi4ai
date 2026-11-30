@@ -32,7 +32,7 @@ In questi casi il limite dipende dall'insufficienza della sintesi o dalla necess
 
 In questi casi proporre:
 
-- [skill Carriera e contribuzione UniPi](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-carriera-contribuzione-1.0.0.zip), se la richiesta riguarda esclusivamente carriera o tasse di lauree e lauree magistrali;
-- [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.0.0.zip), se occorre coinvolgere anche Master, studenti internazionali, Erasmus o altri servizi.
+- [skill Carriera e contribuzione UniPi](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-carriera-contribuzione-1.1.0.zip), se la richiesta riguarda esclusivamente carriera o tasse di lauree e lauree magistrali;
+- [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.1.0.zip), se occorre coinvolgere anche Master, studenti internazionali, Erasmus o altri servizi.
 
 Istruzioni di installazione: [progetto UniPi4AI](https://github.com/Unipisa/unipi4ai).

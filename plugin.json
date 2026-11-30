@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "unipi",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Public information assistant for University of Pisa services and procedures, grounded in verifiable institutional sources.",
   "homepage": "https://github.com/Unipisa/unipi4ai",
   "repository": "https://github.com/Unipisa/unipi4ai",

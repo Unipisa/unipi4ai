@@ -28,7 +28,7 @@ Non formulare una risposta completa dalla sola sintesi se la domanda richiede di
 
 In questi casi proporre:
 
-- [skill Erasmus+ UniPi](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-erasmus-1.0.0.zip), se la richiesta resta nella mobilità Erasmus+;
-- [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.0.0.zip), se coinvolge anche carriera, tasse, studenti internazionali o altri programmi di mobilità.
+- [skill Erasmus+ UniPi](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-erasmus-1.1.0.zip), se la richiesta resta nella mobilità Erasmus+;
+- [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.1.0.zip), se coinvolge anche carriera, tasse, studenti internazionali o altri programmi di mobilità.
 
 Istruzioni di installazione: [progetto UniPi4AI](https://github.com/Unipisa/unipi4ai).

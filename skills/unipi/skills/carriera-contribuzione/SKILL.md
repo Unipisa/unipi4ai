@@ -7,6 +7,10 @@ description: Supporta procedure amministrative UniPi per carriera, immatricolazi
 
 Applica anche le regole comuni del router `unipi`.
 
+## Controllo della versione
+
+Versione locale: `1.1.0`. Se il router non ha già eseguito il controllo in questa conversazione e puoi accedere al web, applica una sola volta la procedura **Controllo della versione** del router usando <https://raw.githubusercontent.com/Unipisa/unipi4ai/main/version.json>. Un controllo non riuscito non implica che la skill sia obsoleta e non deve interrompere la risposta.
+
 ## Ambito
 
 Gestisci le procedure amministrative delle lauree e lauree magistrali, la contribuzione studentesca, Alice, AmmissioneLM, accesso ai corsi e convenzioni di Ateneo. Instrada Master, Scuole di specializzazione e Dottorati alle rispettive aree senza applicare loro le regole contributive delle lauree.

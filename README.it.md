@@ -16,7 +16,7 @@ codex plugin marketplace add Unipisa/unipi4ai
 
 Aprire quindi `/plugins`, scegliere il marketplace **UniPi4AI** e installare **Università di Pisa**. Riavviare il client se il plugin non compare subito.
 
-Chi gestisce un'organizzazione OpenAI può anche scaricare [il pacchetto completo](downloads/unipi4ai-openai-plugin-1.0.0.zip) e caricarlo dalla sezione **Plugins**. Il caricamento non equivale alla pubblicazione nella directory pubblica: sono comunque necessari verifica dell'editore e revisione OpenAI.
+Chi gestisce un'organizzazione OpenAI può anche scaricare [il pacchetto completo](downloads/unipi4ai-openai-plugin-1.1.0.zip) e caricarlo dalla sezione **Plugins**. Il caricamento non equivale alla pubblicazione nella directory pubblica: sono comunque necessari verifica dell'editore e revisione OpenAI.
 
 [Documentazione ufficiale OpenAI sui plugin](https://developers.openai.com/plugins/build/plugins)
 
@@ -29,7 +29,7 @@ In Claude Code aggiungere il repository come marketplace e installare il plugin:
 /plugin install unipi4ai@unipi4ai
 ```
 
-In Claude.ai scaricare [la skill completa UniPi](downloads/unipi-router-1.0.0.zip), aprire la gestione delle skill, scegliere **Add skill** e caricare lo ZIP. La disponibilità delle skill personalizzate dipende dal piano e dalle impostazioni dell'organizzazione.
+In Claude.ai scaricare [la skill completa UniPi](downloads/unipi-router-1.1.0.zip), aprire la gestione delle skill, scegliere **Add skill** e caricare lo ZIP. La disponibilità delle skill personalizzate dipende dal piano e dalle impostazioni dell'organizzazione.
 
 [Documentazione e raccolta ufficiale Anthropic Agent Skills](https://github.com/anthropics/skills)
 
@@ -47,7 +47,7 @@ Riavviare le sessioni Gemini CLI già aperte. L'estensione carica le istruzioni 
 
 ### Sistemi aperti e modelli locali
 
-Se l'agente supporta il formato Agent Skills, installare [la skill completa UniPi](downloads/unipi-router-1.0.0.zip) nella directory delle skill prevista dal sistema.
+Se l'agente supporta il formato Agent Skills, installare [la skill completa UniPi](downloads/unipi-router-1.1.0.zip) nella directory delle skill prevista dal sistema.
 
 Se il modello o l'agente non supporta il routing dinamico:
 
@@ -63,13 +63,13 @@ In questa modalità il dominio viene scelto nella configurazione dell'agente, no
 
 | Pacchetto | Uso consigliato | Download |
 |---|---|---|
-| Plugin completo OpenAI | ChatGPT, Codex e caricamento nel portale OpenAI | [ZIP](downloads/unipi4ai-openai-plugin-1.0.0.zip) |
-| Router UniPi completo | Claude, sistemi Agent Skills e routing multidominio | [ZIP](downloads/unipi-router-1.0.0.zip) |
-| WIS | Studenti internazionali, preiscrizione, visto e titoli esteri | [ZIP](downloads/unipi-wis-1.0.0.zip) |
-| Semestre aperto | Medicina, Odontoiatria, Veterinaria e corsi affini | [ZIP](downloads/unipi-semestre-aperto-1.0.0.zip) |
-| Master | Master universitari di I e II livello | [ZIP](downloads/unipi-master-1.0.0.zip) |
-| Erasmus+ | Mobilità Erasmus+ UE | [ZIP](downloads/unipi-erasmus-1.0.0.zip) |
-| Carriera e contribuzione | Carriera, laurea, trasferimenti, tasse e portale Alice | [ZIP](downloads/unipi-carriera-contribuzione-1.0.0.zip) |
+| Plugin completo OpenAI | ChatGPT, Codex e caricamento nel portale OpenAI | [ZIP](downloads/unipi4ai-openai-plugin-1.1.0.zip) |
+| Router UniPi completo | Claude, sistemi Agent Skills e routing multidominio | [ZIP](downloads/unipi-router-1.1.0.zip) |
+| WIS | Studenti internazionali, preiscrizione, visto e titoli esteri | [ZIP](downloads/unipi-wis-1.1.0.zip) |
+| Semestre aperto | Medicina, Odontoiatria, Veterinaria e corsi affini | [ZIP](downloads/unipi-semestre-aperto-1.1.0.zip) |
+| Master | Master universitari di I e II livello | [ZIP](downloads/unipi-master-1.1.0.zip) |
+| Erasmus+ | Mobilità Erasmus+ UE | [ZIP](downloads/unipi-erasmus-1.1.0.zip) |
+| Carriera e contribuzione | Carriera, laurea, trasferimenti, tasse e portale Alice | [ZIP](downloads/unipi-carriera-contribuzione-1.1.0.zip) |
 
 Le impronte SHA-256 degli archivi sono disponibili in [downloads/SHA256SUMS.txt](downloads/SHA256SUMS.txt).
 

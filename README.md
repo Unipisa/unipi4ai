@@ -16,7 +16,7 @@ codex plugin marketplace add Unipisa/unipi4ai
 
 Then open `/plugins`, select the **UniPi4AI** marketplace, and install **Università di Pisa**. Restart the client if the plugin does not appear immediately.
 
-OpenAI organization administrators can also download the [complete plugin package](downloads/unipi4ai-openai-plugin-1.0.0.zip) and upload it from the **Plugins** section. Uploading a package does not publish it in the public directory: publisher verification and OpenAI review are still required.
+OpenAI organization administrators can also download the [complete plugin package](downloads/unipi4ai-openai-plugin-1.1.0.zip) and upload it from the **Plugins** section. Uploading a package does not publish it in the public directory: publisher verification and OpenAI review are still required.
 
 [Official OpenAI plugin documentation](https://developers.openai.com/plugins/build/plugins)
 
@@ -29,7 +29,7 @@ In Claude Code, add the repository as a marketplace and install the plugin:
 /plugin install unipi4ai@unipi4ai
 ```
 
-In Claude.ai, download the [complete UniPi skill](downloads/unipi-router-1.0.0.zip), open the skill manager, select **Add skill**, and upload the ZIP file. Custom skill availability depends on the subscription plan and organization settings.
+In Claude.ai, download the [complete UniPi skill](downloads/unipi-router-1.1.0.zip), open the skill manager, select **Add skill**, and upload the ZIP file. Custom skill availability depends on the subscription plan and organization settings.
 
 [Official Anthropic Agent Skills documentation and collection](https://github.com/anthropics/skills)
 
@@ -47,7 +47,7 @@ Restart any Gemini CLI sessions that were already open. The extension loads the 
 
 ### Open systems and local models
 
-If the agent supports the Agent Skills format, install the [complete UniPi skill](downloads/unipi-router-1.0.0.zip) in the skill directory used by that system.
+If the agent supports the Agent Skills format, install the [complete UniPi skill](downloads/unipi-router-1.1.0.zip) in the skill directory used by that system.
 
 If the model or agent does not support dynamic routing:
 
@@ -63,13 +63,13 @@ In this mode, the domain is selected in the agent configuration rather than duri
 
 | Package | Recommended use | Download |
 |---|---|---|
-| Complete OpenAI plugin | ChatGPT, Codex, and OpenAI portal uploads | [ZIP](downloads/unipi4ai-openai-plugin-1.0.0.zip) |
-| Complete UniPi router | Claude, Agent Skills systems, and multi-domain routing | [ZIP](downloads/unipi-router-1.0.0.zip) |
-| WIS | International students, pre-enrolment, visas, and foreign qualifications | [ZIP](downloads/unipi-wis-1.0.0.zip) |
-| Open semester | Medicine, Dentistry, Veterinary Medicine, and related degree programmes | [ZIP](downloads/unipi-semestre-aperto-1.0.0.zip) |
-| Postgraduate master's programmes | First- and second-level University Master's programmes | [ZIP](downloads/unipi-master-1.0.0.zip) |
-| Erasmus+ | EU Erasmus+ mobility | [ZIP](downloads/unipi-erasmus-1.0.0.zip) |
-| Student careers and tuition | Careers, graduation, transfers, tuition fees, and the Alice portal | [ZIP](downloads/unipi-carriera-contribuzione-1.0.0.zip) |
+| Complete OpenAI plugin | ChatGPT, Codex, and OpenAI portal uploads | [ZIP](downloads/unipi4ai-openai-plugin-1.1.0.zip) |
+| Complete UniPi router | Claude, Agent Skills systems, and multi-domain routing | [ZIP](downloads/unipi-router-1.1.0.zip) |
+| WIS | International students, pre-enrolment, visas, and foreign qualifications | [ZIP](downloads/unipi-wis-1.1.0.zip) |
+| Open semester | Medicine, Dentistry, Veterinary Medicine, and related degree programmes | [ZIP](downloads/unipi-semestre-aperto-1.1.0.zip) |
+| Postgraduate master's programmes | First- and second-level University Master's programmes | [ZIP](downloads/unipi-master-1.1.0.zip) |
+| Erasmus+ | EU Erasmus+ mobility | [ZIP](downloads/unipi-erasmus-1.1.0.zip) |
+| Student careers and tuition | Careers, graduation, transfers, tuition fees, and the Alice portal | [ZIP](downloads/unipi-carriera-contribuzione-1.1.0.zip) |
 
 SHA-256 checksums for all archives are available in [downloads/SHA256SUMS.txt](downloads/SHA256SUMS.txt).
 

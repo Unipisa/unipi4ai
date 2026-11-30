@@ -27,7 +27,7 @@ Non formulare una risposta completa dalla sola sintesi se la domanda riguarda re
 
 In questi casi proporre:
 
-- [skill Master UniPi](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-master-1.0.0.zip), se la richiesta riguarda soltanto un Master universitario;
-- [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.0.0.zip), se occorre distinguere Master, laurea magistrale, carriera, tasse o studenti internazionali.
+- [skill Master UniPi](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-master-1.1.0.zip), se la richiesta riguarda soltanto un Master universitario;
+- [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.1.0.zip), se occorre distinguere Master, laurea magistrale, carriera, tasse o studenti internazionali.
 
 Istruzioni di installazione: [progetto UniPi4AI](https://github.com/Unipisa/unipi4ai).

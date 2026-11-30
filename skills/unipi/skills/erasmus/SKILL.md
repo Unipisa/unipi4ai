@@ -1,11 +1,15 @@
 ---
 name: unipi-erasmus
-description: Supporta la mobilità Erasmus+ UE dell'Università di Pisa: candidatura, selezione, sedi, contributi, contratto, Learning Agreement, arrivo, modifiche e chiusura. Non usare per decidere casi individuali o per mobilità estranee al programma trattato.
+description: "Supporta la mobilità Erasmus+ UE dell'Università di Pisa: candidatura, selezione, sedi, contributi, contratto, Learning Agreement, arrivo, modifiche e chiusura. Non usare per decidere casi individuali o per mobilità estranee al programma trattato."
 ---
 
 # Erasmus+ UniPi
 
 Applica anche le regole comuni del router `unipi`.
+
+## Controllo della versione
+
+Versione locale: `1.1.0`. Se il router non ha già eseguito il controllo in questa conversazione e puoi accedere al web, applica una sola volta la procedura **Controllo della versione** del router usando <https://raw.githubusercontent.com/Unipisa/unipi4ai/main/version.json>. Un controllo non riuscito non implica che la skill sia obsoleta e non deve interrompere la risposta.
 
 ## Identificazione del caso
 

@@ -27,7 +27,7 @@ Non formulare una risposta completa dalla sola sintesi se la domanda riguarda un
 
 In questi casi proporre:
 
-- [skill WIS UniPi](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-wis-1.0.0.zip), se la richiesta resta nell'ambito studenti internazionali;
-- [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.0.0.zip), se coinvolge anche tasse, carriera, Master, Erasmus o altri servizi.
+- [skill WIS UniPi](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-wis-1.1.0.zip), se la richiesta resta nell'ambito studenti internazionali;
+- [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.1.0.zip), se coinvolge anche tasse, carriera, Master, Erasmus o altri servizi.
 
 Istruzioni di installazione: [progetto UniPi4AI](https://github.com/Unipisa/unipi4ai).

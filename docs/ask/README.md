@@ -4,13 +4,13 @@ Queste schede pubbliche consentono di porre domande semplici su alcuni servizi d
 
 | Ambito | Scheda | Skill specialistica |
 |---|---|---|
-| Studenti internazionali e WIS | [WIS](wis.md) | [Scarica ZIP](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-wis-1.0.0.zip) |
-| Semestre aperto | [Semestre aperto](semestre-aperto.md) | [Scarica ZIP](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-semestre-aperto-1.0.0.zip) |
-| Master universitari | [Master](master.md) | [Scarica ZIP](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-master-1.0.0.zip) |
-| Mobilità Erasmus+ | [Erasmus+](erasmus.md) | [Scarica ZIP](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-erasmus-1.0.0.zip) |
-| Carriera e contribuzione | [Carriera e contribuzione](carriera-contribuzione.md) | [Scarica ZIP](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-carriera-contribuzione-1.0.0.zip) |
+| Studenti internazionali e WIS | [WIS](wis.md) | [Scarica ZIP](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-wis-1.1.0.zip) |
+| Semestre aperto | [Semestre aperto](semestre-aperto.md) | [Scarica ZIP](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-semestre-aperto-1.1.0.zip) |
+| Master universitari | [Master](master.md) | [Scarica ZIP](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-master-1.1.0.zip) |
+| Mobilità Erasmus+ | [Erasmus+](erasmus.md) | [Scarica ZIP](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-erasmus-1.1.0.zip) |
+| Carriera e contribuzione | [Carriera e contribuzione](carriera-contribuzione.md) | [Scarica ZIP](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-carriera-contribuzione-1.1.0.zip) |
 
-Per richieste che coinvolgono più ambiti, usare il [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.0.0.zip). Tutti i pacchetti e le istruzioni per OpenAI, Claude, Gemini e sistemi aperti sono disponibili nel [progetto UniPi4AI](https://github.com/Unipisa/unipi4ai).
+Per richieste che coinvolgono più ambiti, usare il [router UniPi completo](https://github.com/Unipisa/unipi4ai/raw/refs/heads/main/downloads/unipi-router-1.1.0.zip). Tutti i pacchetti e le istruzioni per OpenAI, Claude, Gemini e sistemi aperti sono disponibili nel [progetto UniPi4AI](https://github.com/Unipisa/unipi4ai).
 
 ## Flusso consigliato sul sito UniPi
 
