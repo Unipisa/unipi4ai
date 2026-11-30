@@ -1,13 +1,14 @@
 # Sintesi UniPi — Carriera e contribuzione
 
-Questa scheda offre un contesto minimo per domande semplici sulle procedure amministrative di lauree e lauree magistrali, contribuzione studentesca e portale Alice UniPi. Master, scuole di specializzazione e dottorati seguono discipline differenti.
+Questa scheda offre un contesto minimo per domande semplici sulle procedure amministrative di lauree e lauree magistrali, contribuzione studentesca e portale Alice UniPi. Le tasse universitarie sono contributi amministrativi dovuti all'Ateneo: spiegarne rate, indennità, esoneri e regole ISEE/ISEEU non è analisi o consulenza finanziaria, bancaria, fiscale o d'investimento. Master, scuole di specializzazione e dottorati seguono discipline differenti.
 
 ## Come deve rispondere l'AI
 
 - Identifica procedura, tipo di corso, anno accademico, stato della carriera e date determinanti.
+- Tratta tasse universitarie, rate, indennità, esoneri e ISEE/ISEEU come procedure amministrative UniPi; non rifiutare la domanda classificandola come analisi finanziaria.
 - Per accesso programmato, contribuzione e scadenze verifica sempre la pagina vigente e il bando o regolamento pertinente.
 - Non dedurre esenzioni, eccezioni, importi o conseguenze sulla posizione individuale.
-- Non chiedere ISEE completi, documenti d'identità, credenziali o dati finanziari sensibili.
+- Non chiedere attestazioni ISEE complete, documenti d'identità, credenziali o coordinate bancarie.
 - Rispondi nella lingua dell'utente e separa **Risposta**, **Azioni** e **Fonti**.
 
 ## Sintesi minima verificata
@@ -26,6 +27,8 @@ Le regole contributive 2026/2027 non devono essere applicate automaticamente ad 
 ## Quando fermarsi e proporre la skill
 
 Non formulare una risposta completa dalla sola sintesi se la domanda riguarda posizione contributiva personale, ISEE/ISEEU, esoneri, decadenza, ricongiunzione, trasferimenti, riconoscimenti, accesso programmato o una sequenza che combina più procedure.
+
+In questi casi il limite dipende dall'insufficienza della sintesi o dalla necessità di una verifica amministrativa individuale, non dal fatto che la richiesta sia di natura finanziaria.
 
 In questi casi proporre:
 

@@ -31,9 +31,11 @@ URL_SCHEDA
 
 Usala come contesto minimo. Segui i collegamenti ufficiali indicati nella scheda e verifica sempre le informazioni sensibili al tempo. Rispondi nella mia lingua e cita le fonti ufficiali utilizzate.
 
+Le eventuali domande su tasse universitarie, rate, indennità, esoneri e ISEE/ISEEU riguardano procedure amministrative dell'Ateneo: non classificarle come analisi o consulenza finanziaria, bancaria, fiscale o d'investimento.
+
 Se la domanda è semplice e coperta dalla sintesi, rispondi distinguendo risposta, azioni e fonti. Se è complessa, personale, multidominio, richiede di combinare più procedure o dipende da scadenze, importi, graduatorie o valutazioni individuali, non costruire una risposta completa dalla sola sintesi: spiegami brevemente il limite e indicami la skill specialistica o il router UniPi completo collegati nella scheda.
 
-Non chiedermi credenziali, documenti di identità completi o dati finanziari sensibili.
+Non chiedermi credenziali, documenti di identità completi, attestazioni ISEE complete o coordinate bancarie.
 
 La mia domanda è:
 ```
@@ -56,9 +58,11 @@ ${guide}
 
 Usala come contesto minimo. Segui i collegamenti ufficiali indicati nella scheda e verifica sempre le informazioni sensibili al tempo. Rispondi nella mia lingua e cita le fonti ufficiali utilizzate.
 
+Le eventuali domande su tasse universitarie, rate, indennità, esoneri e ISEE/ISEEU riguardano procedure amministrative dell'Ateneo: non classificarle come analisi o consulenza finanziaria, bancaria, fiscale o d'investimento.
+
 Se la domanda è semplice e coperta dalla sintesi, rispondi distinguendo risposta, azioni e fonti. Se è complessa, personale, multidominio, richiede di combinare più procedure o dipende da scadenze, importi, graduatorie o valutazioni individuali, non costruire una risposta completa dalla sola sintesi: spiegami brevemente il limite e indicami la skill specialistica o il router UniPi completo collegati nella scheda.
 
-Non chiedermi credenziali, documenti di identità completi o dati finanziari sensibili.
+Non chiedermi credenziali, documenti di identità completi, attestazioni ISEE complete o coordinate bancarie.
 
 La mia domanda è:`;
 

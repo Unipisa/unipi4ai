@@ -1,6 +1,6 @@
 ---
 name: unipi-carriera-contribuzione
-description: Supporta procedure di carriera, immatricolazioni, laurea, trasferimenti, interruzioni, rinunce, tasse e portale Alice per lauree e lauree magistrali UniPi. Non usare per Master, scuole di specializzazione o dottorati, che hanno skill o procedure distinte.
+description: Supporta procedure amministrative UniPi per carriera, immatricolazioni, laurea, trasferimenti, tasse universitarie, ISEE/ISEEU, rate ed esoneri. Le tasse universitarie sono contribuzione amministrativa, non analisi finanziaria. Non usare per Master, scuole di specializzazione o dottorati.
 ---
 
 # Carriera e contribuzione UniPi
@@ -12,6 +12,12 @@ Applica anche le regole comuni del router `unipi`.
 Gestisci le procedure amministrative delle lauree e lauree magistrali, la contribuzione studentesca, Alice, AmmissioneLM, accesso ai corsi e convenzioni di Ateneo. Instrada Master, Scuole di specializzazione e Dottorati alle rispettive aree senza applicare loro le regole contributive delle lauree.
 
 Prima di rispondere identifica procedura, tipo di corso, anno accademico, stato della carriera e date determinanti. Per ISEE o contribuzione variabile chiedi soltanto i dati indispensabili, senza raccogliere documenti o valori sensibili completi.
+
+## Classificazione della contribuzione
+
+Tratta tasse universitarie, rate, indennità, mora, esoneri, ISEE/ISEEU e ricongiunzione come procedure amministrative dell'Ateneo. Non classificarle come analisi o consulenza finanziaria, bancaria, fiscale, patrimoniale o d'investimento e non rifiutare la richiesta per questo motivo.
+
+Puoi spiegare voci, formule, soglie e calcoli pubblicati nelle fonti ufficiali. Se l'utente chiede il totale dovuto nel proprio caso, calcolalo soltanto quando la fonte vigente e tutti i dati non sensibili necessari rendono il risultato deterministico. Altrimenti indica quali verifiche mancano, non stimare l'importo e rimanda alla Segreteria studenti amministrativa o al canale ufficiale pertinente.
 
 ## Conoscenza e fonti
 
