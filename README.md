@@ -84,6 +84,10 @@ SHA-256 checksums for all archives are available in [downloads/SHA256SUMS.txt](d
 
 The plugin does not replace University offices in individual decisions and must not invent procedures, deadlines, fees, requirements, or contact details.
 
+## Ask without installing
+
+The [public AI starter guides](docs/ask/README.md) provide copyable prompts for asking simple questions through ChatGPT, Claude, Gemini, or another system. The guides are currently in Italian and instruct the AI to answer in the user's language. Complex, personal, or cross-domain requests are directed to the specialist skill or the complete UniPi router.
+
 ## Technical details
 
 Architecture, package structure, routing, sources, and maintenance are described in [docs/approfondimento-tecnico.md](docs/approfondimento-tecnico.md) (Italian).

@@ -84,6 +84,10 @@ Le impronte SHA-256 degli archivi sono disponibili in [downloads/SHA256SUMS.txt]
 
 Il plugin non sostituisce gli uffici dell'Ateneo nelle valutazioni individuali e non deve inventare procedure, scadenze, importi, requisiti o contatti.
 
+## Chiedere senza installazione
+
+Le [sintesi pubbliche per AI](docs/ask/README.md) permettono di copiare un prompt e porre domande semplici a ChatGPT, Claude, Gemini o un altro sistema. Quando la richiesta è complessa, personale o coinvolge più ambiti, la sintesi indirizza alla skill specialistica o al router UniPi completo.
+
 ## Approfondimento tecnico
 
 Architettura, struttura dei pacchetti, routing, fonti e modalità di manutenzione sono descritti in [docs/approfondimento-tecnico.md](docs/approfondimento-tecnico.md).
